@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ===== META ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===== TITLE ===== -->
+    <title>UrbanSprout | Contact</title>
+
+    <!-- ===== CSS ===== -->
+    <link rel="stylesheet" href="css/style2.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     NAVBAR (CONSISTENCY MARKS)
+===================================================== -->
+<nav class="navbar">
+    <div class="container">
+        <a href="index.html" class="logo">UrbanSprout</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- =====================================================
+     PAGE TITLE
+===================================================== -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">Contact UrbanSprout</div>
+        <p class="section-copy">Reach out with questions about products, gardening, or sustainability support in the city.</p>
+        <div class="feedback-form">
+            <form id="contact-form" onsubmit="return validateContactForm(event)">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+
+                <div class="feedback-notice" id="contact-notice"></div>
+                <input type="submit" value="Send Message">
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+<footer>
+    <div class="container">
+        <p>© 2026 UrbanSprout</p>
+    </div>
+</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

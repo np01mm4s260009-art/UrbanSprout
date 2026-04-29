@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UrbanSprout blog covering technology in urban gardening, sustainability, and community stories.">
+    <title>UrbanSprout | Blog</title>
+    <link rel="stylesheet" href="css/style2.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">UrbanSprout</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="container blog-page">
+            <div class="section-title">Urban Gardening Insights</div>
+            <p class="section-copy">Explore technology, sustainability, community stories, and smart gardening practices.</p>
+
+            <article class="card blog-section">
+                <div class="blog-header">
+                    <div>
+                        <h2>Technology in Urban Gardening</h2>
+                        <p>How sensors, apps, and automation shape city farming.</p>
+                    </div>
+                    <button class="btn btn-secondary" onclick="toggleBlogSection('section-tech')">Toggle</button>
+                </div>
+                <div id="section-tech" class="blog-content">
+                    <p>Urban gardeners are using smart watering systems, plant monitors, and online communities to grow food efficiently in small spaces.</p>
+                </div>
+            </article>
+
+            <article class="card blog-section">
+                <div class="blog-header">
+                    <div>
+                        <h2>Positive Impact of Technology</h2>
+                        <p>Benefits of smart tools and data-driven gardening.</p>
+                    </div>
+                    <button class="btn btn-secondary" onclick="toggleBlogSection('section-positive')">Toggle</button>
+                </div>
+                <div id="section-positive" class="blog-content hidden">
+                    <p>Technology helps reduce waste, monitor plant health, and provide convenient reminders for watering, making gardening more accessible.</p>
+                </div>
+            </article>
+
+            <article class="card blog-section">
+                <div class="blog-header">
+                    <div>
+                        <h2>Negative Impact of Technology</h2>
+                        <p>Risks of over-reliance on devices and e-waste.</p>
+                    </div>
+                    <button class="btn btn-secondary" onclick="toggleBlogSection('section-negative')">Toggle</button>
+                </div>
+                <div id="section-negative" class="blog-content hidden">
+                    <p>Excessive gadgets can increase costs, reduce hands-on gardening skills, and contribute to electronic waste if not responsibly recycled.</p>
+                </div>
+            </article>
+
+            <article class="card blog-section">
+                <div class="blog-header">
+                    <div>
+                        <h2>Sustainable Gardening with Tech</h2>
+                        <p>Combining eco-friendly habits with modern tools.</p>
+                    </div>
+                    <button class="btn btn-secondary" onclick="toggleBlogSection('section-sustainable')">Toggle</button>
+                </div>
+                <div id="section-sustainable" class="blog-content hidden">
+                    <p>Reuse containers, capture rainwater, and pair composting with sensor-based moisture tracking to build a greener home garden.</p>
+                </div>
+            </article>
+
+            <article class="card blog-section">
+                <div class="blog-header">
+                    <div>
+                        <h2>Tips & Tricks</h2>
+                        <p>Quick help for balcony gardeners.</p>
+                    </div>
+                    <button class="btn btn-secondary" onclick="toggleBlogSection('section-tips')">Toggle</button>
+                </div>
+                <div id="section-tips" class="blog-content hidden">
+                    <p>Choose compact plant varieties, use vertical planters, and create a schedule for watering and fertilizing to stay organized.</p>
+                </div>
+            </article>
+
+            <article class="card blog-section">
+                <div class="blog-header">
+                    <div>
+                        <h2>News / Updates</h2>
+                        <p>Latest headlines from the UrbanSprout community.</p>
+                    </div>
+                    <button class="btn btn-secondary" onclick="toggleBlogSection('section-news')">Toggle</button>
+                </div>
+                <div id="section-news" class="blog-content hidden">
+                    <p>UrbanSprout launched a new sensor kit to help city gardeners measure moisture, light, and temperature in one compact system.</p>
+                </div>
+            </article>
+
+            <article class="card blog-section">
+                <div class="blog-header">
+                    <div>
+                        <h2>Community Stories</h2>
+                        <p>Real gardeners share their journey.</p>
+                    </div>
+                    <button class="btn btn-secondary" onclick="toggleBlogSection('section-community')">Toggle</button>
+                </div>
+                <div id="section-community" class="blog-content hidden">
+                    <p>People across the city are turning rooftops, balconies, and windowsills into green spaces that feed their families and promote wellness.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 UrbanSprout | Gardening blog</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
